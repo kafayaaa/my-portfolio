@@ -39,7 +39,7 @@ export default function ContactSection() {
   >("idle");
 
   const handleInputChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
@@ -98,12 +98,12 @@ export default function ContactSection() {
       url: "https://linkedin.com/in/rizqikafamuntaqa",
       color: "hover:text-blue-600",
     },
-    {
-      name: "Behance",
-      icon: <FaBehance className="text-2xl" />,
-      url: "https://behance.net/rizqikmuntaqa",
-      color: "hover:text-blue-500",
-    },
+    // {
+    //   name: "Behance",
+    //   icon: <FaBehance className="text-2xl" />,
+    //   url: "https://behance.net/rizqikmuntaqa",
+    //   color: "hover:text-blue-500",
+    // },
     {
       name: "Instagram",
       icon: <FaInstagram className="text-2xl" />,

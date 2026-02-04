@@ -80,10 +80,9 @@ export default function AboutSection() {
               <motion.div variants={fadeInUp} className="space-y-8">
                 <p className="text-justify text-md md:text-lg lg:text-xl leading-relaxed text-slate-700 dark:text-slate-300">
                   Greetings! I&apos;m Rizqi Kafa Muntaqa, a passionate web
-                  developer and UI/UX designer based in Indonesia. With a strong
-                  foundation in both front-end and back-end development, I
-                  specialize in creating dynamic and user-friendly web
-                  experiences.
+                  developer based in Indonesia. With a strong foundation in both
+                  front-end and back-end development, I specialize in creating
+                  dynamic and user-friendly web experiences.
                 </p>
 
                 {/* Skills Highlights */}
@@ -93,7 +92,7 @@ export default function AboutSection() {
                       Frontend
                     </h4>
                     <p className="text-sm text-slate-600 dark:text-slate-400">
-                      React, Next.js, Tailwind
+                      React JS, Next JS, Tailwind CSS
                     </p>
                   </div>
                   <div className="bg-white dark:bg-slate-800 p-4 rounded-lg shadow-md border-l-4 border-blue-500">
@@ -101,7 +100,7 @@ export default function AboutSection() {
                       Backend
                     </h4>
                     <p className="text-sm text-slate-600 dark:text-slate-400">
-                      Laravel
+                      Node JS, Express JS, Laravel
                     </p>
                   </div>
                   <div className="bg-white dark:bg-slate-800 p-4 rounded-lg shadow-md border-l-4 border-purple-500">
