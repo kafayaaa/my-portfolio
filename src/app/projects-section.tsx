@@ -24,6 +24,58 @@ export default function ProjectsSection() {
   const projects = [
     {
       id: 1,
+      title: "ShutterUp",
+      category: "web-development",
+      description:
+        "ShutterUp is an online webstore specializing in selling cameras and related equipment.",
+      image: "/images/projects/shutterup.png",
+      technologies: [
+        "Next.js",
+        "PostgreSQL",
+        "Supabase",
+        "Midtrans",
+        "Tailwind",
+      ],
+      url: "https://shutterup.vercel.app/",
+      featured: true,
+    },
+    {
+      id: 2,
+      title: "Skindex",
+      category: "web-development",
+      description:
+        "Skindex is an intelligent skin health companion that leverages Artificial Intelligence to analyze skin conditions through image recognition.",
+      image: "/images/projects/skindex.png",
+      technologies: [
+        "Next.js",
+        "Express.js",
+        "PostgreSQL",
+        "Supabase",
+        "Gemini AI API",
+        "Tailwind",
+      ],
+      url: "https://skindex-kafa.vercel.app/",
+      featured: true,
+    },
+    {
+      id: 3,
+      title: "Quick Career Coach",
+      category: "web-development",
+      description:
+        "Quick Career Coach is a web-based CV analysis application that uses AI to analyze CVs.",
+      image: "/images/projects/qcc.png",
+      technologies: [
+        "Next.js",
+        "Express.js",
+        "PostgreSQL",
+        "Gemini AI API",
+        "Tailwind",
+      ],
+      url: "https://quickcareercoach.vercel.app/",
+      featured: true,
+    },
+    {
+      id: 4,
       title: "Sistem Prediksi Penjualan",
       category: "web-development",
       description:
@@ -34,7 +86,7 @@ export default function ProjectsSection() {
       featured: true,
     },
     {
-      id: 2,
+      id: 5,
       title: "Ponpes Ulumul Qur'an",
       category: "ui-ux-design",
       description:
@@ -65,7 +117,7 @@ export default function ProjectsSection() {
             "Project category:",
             project.category,
             "Filter:",
-            activeFilter
+            activeFilter,
           );
           return project.category === activeFilter;
         });
@@ -154,6 +206,7 @@ export default function ProjectsSection() {
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.9 }}
                         href={project.url}
+                        target="_blank"
                         className="w-12 h-12 bg-white rounded-full flex items-center justify-center text-slate-800 hover:bg-blue-500 hover:text-white transition-colors duration-300"
                         title="Live Demo"
                       >
